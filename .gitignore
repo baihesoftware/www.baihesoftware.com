@@ -1,0 +1,7 @@
+# Windows files
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# macOS files
+.DS_Store
